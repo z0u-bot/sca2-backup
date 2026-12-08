@@ -1,12 +1,13 @@
 {
- "ran_at": "2026-12-07T13:25:30+00:00",
+ "ran_at": "2026-12-08T14:26:03+00:00",
  "mirror": "z0u-bot/sca2-mirror",
  "backup": "z0u-bot/sca2-backup",
  "backup_bucket": "z0u-bot/sca2-backup-store",
  "dry_run": false,
  "code": {
   "source": "https://github.com/z0u/sca2.git",
-  "sha": "be1421d632d82b2cf180c7f753deee587f08c3cb"
+  "sha": "8ae8da4671a7bbd8763ef71449a28fae87333487",
+  "snapshot": "snap/2026-12-08"
  },
  "store": {
   "source": "z0u/sca2-store",
