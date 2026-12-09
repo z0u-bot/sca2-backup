@@ -1,20 +1,30 @@
 {
- "ran_at": "2026-12-08T14:26:03+00:00",
+ "ran_at": "2026-12-09T16:43:14+00:00",
  "mirror": "z0u-bot/sca2-mirror",
  "backup": "z0u-bot/sca2-backup",
  "backup_bucket": "z0u-bot/sca2-backup-store",
  "dry_run": false,
  "code": {
   "source": "https://github.com/z0u/sca2.git",
-  "sha": "8ae8da4671a7bbd8763ef71449a28fae87333487",
-  "snapshot": "snap/2026-12-08"
+  "sha": "5119163115d8f3804f97bb2dafa1fa95b287a575",
+  "snapshot": "snap/2026-12-09"
  },
  "store": {
-  "source": "z0u/sca2-store",
-  "seen": 15196
+  "error": "Failed to apply 9 out of 200 operation(s) on bucket 'z0u-bot/sca2-backup-store':\n  - cas/6e/6e9105861d86229b5ede0260754d9ad40a73cfe86d2e7d9902c7ee830013a7f3: File not found in Xet storage\n  - cas/73/737b3d49ded12ff1220c03f64c5770395058a75cee43973e572a99b9eaafa4e1: File not found in Xet storage\n  - cas/74/74a9b2757b15961bd5908d1ae75dc86dc26cf27ca4cfe46d5c54b834d6551a02: File not found in Xet storage\n  - cas/78/7848454a7346e25e0eaee675fc09fd9527e60bae067108239446a8a4d41ff2a3: File not found in Xet storage\n  - cas/79/793dfb82095c3871d7ca6fe6d3fbc1ee75e6d4f87c8bdd92c994d341f2d7fa7c: File not found in Xet storage\n  - cas/7d/7dabc44363573c518d68e9e6f97980f52297619e4198994cef263e7cecb75849: File not found in Xet storage\n  - cas/7e/7e7af2586eeaf5cbd41559b64d8e96540954b57e2601f1b1f105d146979cd8b3: File not found in Xet storage\n  - cas/80/801efac900625d9a153bf7ce28e3376c59cf49f4ed080cca7fb5715476303a2a: File not found in Xet storage\n  - cas/83/83c5eb8bb4df9bc5c6318c1d41ef11452e0e909fb33d1e8d6ae173b97bef89e2: File not found in Xet storage"
  },
  "pub": {
   "source": "z0u/sca2-pub",
-  "seen": 1865
- }
+  "seen": 1870,
+  "copied": 5,
+  "commits": [
+   "7cabb3b99a0fc635139711892405f9341d3afa40",
+   "75bc54faca0ce51d7a723779bc149ae6786969a5",
+   "51950ed54bdafb103702908e475e3bc2a696726a",
+   "5d7cb0f2ea42d8ea9a9867327705d9d2001583bb",
+   "3aeea131acc8015988cdb483b662be9d6b51ac26"
+  ]
+ },
+ "errors": [
+  "store: Failed to apply 9 out of 200 operation(s) on bucket 'z0u-bot/sca2-backup-store':\n  - cas/6e/6e9105861d86229b5ede0260754d9ad40a73cfe86d2e7d9902c7ee830013a7f3: File not found in Xet storage\n  - cas/73/737b3d49ded12ff1220c03f64c5770395058a75cee43973e572a99b9eaafa4e1: File not found in Xet storage\n  - cas/74/74a9b2757b15961bd5908d1ae75dc86dc26cf27ca4cfe46d5c54b834d6551a02: File not found in Xet storage\n  - cas/78/7848454a7346e25e0eaee675fc09fd9527e60bae067108239446a8a4d41ff2a3: File not found in Xet storage\n  - cas/79/793dfb82095c3871d7ca6fe6d3fbc1ee75e6d4f87c8bdd92c994d341f2d7fa7c: File not found in Xet storage\n  - cas/7d/7dabc44363573c518d68e9e6f97980f52297619e4198994cef263e7cecb75849: File not found in Xet storage\n  - cas/7e/7e7af2586eeaf5cbd41559b64d8e96540954b57e2601f1b1f105d146979cd8b3: File not found in Xet storage\n  - cas/80/801efac900625d9a153bf7ce28e3376c59cf49f4ed080cca7fb5715476303a2a: File not found in Xet storage\n  - cas/83/83c5eb8bb4df9bc5c6318c1d41ef11452e0e909fb33d1e8d6ae173b97bef89e2: File not found in Xet storage"
+ ]
 }
