@@ -1,34 +1,32 @@
 {
- "ran_at": "2026-12-14T19:14:12+00:00",
+ "ran_at": "2026-12-15T23:05:38+00:00",
  "mirror": "z0u-bot/sca2-mirror",
  "backup": "z0u-bot/sca2-backup",
  "backup_bucket": "z0u-bot/sca2-backup-store",
  "dry_run": false,
  "code": {
   "source": "https://github.com/z0u/sca2.git",
-  "sha": "f1b13b95ad9186b9a87445a2794e8f6af55db427"
+  "sha": "1734b5dcf7da60d28712609f22ec8f494a412864",
+  "snapshot": "snap/2026-12-15"
  },
  "store": {
   "source": "z0u/sca2-store",
-  "seen": 15693,
-  "copied": 85,
-  "bytes": 130918015,
+  "seen": 15866,
+  "copied": 234,
+  "bytes": 431667392,
   "commits": [
-   "189014b670a5183d9de5fe2079b6645704811711"
+   "e38b60a32c11d4c7c227258f7a856c1bd56cfc32"
   ]
  },
  "pub": {
   "source": "z0u/sca2-pub",
-  "seen": 1882,
-  "copied": 7,
+  "seen": 1886,
+  "copied": 4,
   "commits": [
-   "c4073f8e84e85a1dbb897d69d3390e146f3e6a83",
-   "8137f9cbd458ebd1b9a0e67959630648643a951e",
-   "42118d1713c99e709500d0d22000bad1ef7a5317",
-   "e7ea48d3be19067733fe55da374a12637d1e73d9",
-   "5c6bf78f730a25bf3cf09d8a565917209c96d975",
-   "549e4bf5eb74912d9b850b9893a8f43814506fa7",
-   "14eb338ff90c1e4bed117f64fa58d016d186f582"
+   "7ec717fe0d1a56e901f7dbf66475e105b5f38e0e",
+   "b0f9b40a72342960888e970f1a4549d1d1619943",
+   "883cb7170cfaeea3b35a5d03af9ef9af60c79bcb",
+   "c96843dcdcb269ed066acb11421ca98d5bb11d58"
   ]
  }
 }
