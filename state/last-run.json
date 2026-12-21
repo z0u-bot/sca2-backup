@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-20T09:22:33+00:00",
+ "ran_at": "2026-12-21T10:34:08+00:00",
  "mirror": "z0u-bot/sca2-mirror",
  "backup": "z0u-bot/sca2-backup",
  "backup_bucket": "z0u-bot/sca2-backup-store",
@@ -10,19 +10,22 @@
  },
  "store": {
   "source": "z0u/sca2-store",
-  "seen": 16388,
-  "copied": 118,
-  "bytes": 89243816,
+  "seen": 16512,
+  "copied": 174,
+  "bytes": 133360179,
   "commits": [
-   "37ca6107877f02c56b7fcd62d5085fa0495727d4"
+   "3dbf2c37dd2ab52ed1bcc95627f9baae2b00cbfa"
   ]
  },
  "pub": {
   "source": "z0u/sca2-pub",
-  "seen": 1906,
-  "copied": 1,
+  "seen": 1910,
+  "copied": 4,
   "commits": [
-   "abc9c16351c14f63f2115607f21c77d62ab89f99"
+   "82c71528944f6fb5fa2fc415752fe22893a25f7f",
+   "8374b32f8eec072f2569e8e9420d9e786d69e7fc",
+   "3dba7fdf183215291b20d646bbddadd3f637bd63",
+   "363fe75d228f76362f35f9ba1e2ca05de5313217"
   ]
  }
 }
