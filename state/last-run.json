@@ -1,13 +1,12 @@
 {
- "ran_at": "2026-12-24T10:23:08+00:00",
+ "ran_at": "2026-12-25T10:31:56+00:00",
  "mirror": "z0u-bot/sca2-mirror",
  "backup": "z0u-bot/sca2-backup",
  "backup_bucket": "z0u-bot/sca2-backup-store",
  "dry_run": false,
  "code": {
   "source": "https://github.com/z0u/sca2.git",
-  "sha": "b909fde234a430238ae7e4997d78a90f47757479",
-  "snapshot": "snap/2026-12-24"
+  "sha": "b909fde234a430238ae7e4997d78a90f47757479"
  },
  "store": {
   "source": "z0u/sca2-store",
@@ -15,10 +14,6 @@
  },
  "pub": {
   "source": "z0u/sca2-pub",
-  "seen": 1931,
-  "copied": 1,
-  "commits": [
-   "f9a45b5dc1ff0474f12fec98bb9829037e0def4a"
-  ]
+  "seen": 1931
  }
 }
