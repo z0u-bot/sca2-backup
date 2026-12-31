@@ -1,43 +1,43 @@
 {
- "ran_at": "2026-12-30T10:44:56+00:00",
+ "ran_at": "2026-12-31T10:55:06+00:00",
  "mirror": "z0u-bot/sca2-mirror",
  "backup": "z0u-bot/sca2-backup",
  "backup_bucket": "z0u-bot/sca2-backup-store",
  "dry_run": false,
  "code": {
   "source": "https://github.com/z0u/sca2.git",
-  "sha": "61991d2bfd759fa8e3ad4e6430429f0262d8116f",
-  "snapshot": "snap/2026-12-30"
+  "sha": "e516533aadf8b64bc475462d3d19a4fb35a7f516",
+  "snapshot": "snap/2026-12-31"
  },
  "store": {
   "source": "z0u/sca2-store",
-  "seen": 17282,
-  "copied": 342,
-  "bytes": 290056265,
+  "seen": 17370,
+  "copied": 102,
+  "bytes": 82425069,
   "commits": [
-   "d23f00aee14e5faca1b8cedbb4e0e8f317fab906"
+   "497591e58df1be8310c70fc7ef8a4256c5d3bdf3"
   ]
  },
  "pub": {
   "source": "z0u/sca2-pub",
-  "seen": 1959,
+  "seen": 1974,
   "copied": 15,
   "commits": [
-   "ba4b7635e551cf60cfc44b86898fa494cd89f14a",
-   "b91c6eaa40feb535d1bbcbdeea45884ef679f69f",
-   "68f9a63d311eaa75f300f44d68630b9554c27b50",
-   "7397b9d4e041fb5ed6e9e1340d739355b0c96367",
-   "b38491c259e73ee35a470798f23aff50ba167893",
-   "2aaed5df86a3a8babb3101d5cb0f3bf1e8d71c7d",
-   "238d6dfa5864a83ed403ceb290e343277cfbecba",
-   "d2ff27ea41fc42a659e0ba0c766b18454ad14b20",
-   "bc766ce61a8ab735a27da189ea0a64e58e3b4d53",
-   "b739ab99e05c35d0741722a944de35f5899c3701",
-   "2cddc48f1f40ac58a10d23f517e240913542600b",
-   "248a1ff4f1f513390c56559899b3ae26d8ecd730",
-   "8963d20c9bb364e4541e30bc7dc87ecaa788f493",
-   "779938d1c560a79f6495691f9ecf2d5d86ed5f21",
-   "fa4475dab03b07c5c59972f05b2256c838c4c01f"
+   "344fe8cdce7326c2adfc95c8691395e87974c899",
+   "ea9f5828f64cd63c16bf4fa0f20c546c3e31f3d0",
+   "0e7d08dad4ef412395c45f533006a7b3f89d4625",
+   "4d71039707ae8c84d2921d73ce251513182645ea",
+   "399ce7abff12ffd3e767569492e64f8782dbf475",
+   "5b080898ff8244fa467d90411344afe18cc66f2d",
+   "bdf60382b2ab345d83a00c60821ad4e1403b85c5",
+   "2cb1541f707325f53a07711a7e4aa8eeb354463e",
+   "740d0c237d4d39ab3a9c88d70b331ee118aa2000",
+   "5bc70bd282efcbcfdd0d699fc4e8240e464e1cb4",
+   "bc8318e843c77ccb59a6b67eb7ea3c2ef6aba8e7",
+   "e27e5624e8957c874d21b7fa8914e5ff8c02cadd",
+   "a56726552efe28e4ab08258d18de8dd32b9e212b",
+   "3274c19546761bb6896d883e84a6ed1c0356df02",
+   "c7a6411e245e0fec6c9d0aa7b165017b4090a9c4"
   ]
  }
 }
